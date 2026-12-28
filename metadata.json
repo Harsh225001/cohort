@@ -1,0 +1,6 @@
+{
+  "name": "Cohort IQ",
+  "description": "Training & Placement Intelligence Platform — Turn Student Performance Into Placement Intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
